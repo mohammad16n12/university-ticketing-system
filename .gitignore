@@ -30,3 +30,10 @@ yarn-error.log*
 .idea/
 *.swp
 *.swo
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+venv/
+db.sqlite3
